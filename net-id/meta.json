@@ -1,0 +1,28 @@
+{
+  "title": "net-id",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Stealing Raden Saleh.mp4",
+  "segmentTime": 5,
+  "subtitles": [
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "Stealing Raden Saleh.Indonesian [Original] (forced).srt",
+      "cues": 47,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Stealing Raden Saleh.English.srt",
+      "cues": 1604,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T22:23:37Z"
+}
